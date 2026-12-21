@@ -99,13 +99,7 @@
     const data = new FormData(loginForm);
     const username = String(data.get("username")).trim();
     const password = String(data.get("password"));
-    const firebaseEnabled = window.KILAPO_CONFIG && window.KILAPO_CONFIG.firebase.enabled;
     const notice = document.querySelector("[data-admin-login-notice]");
-
-    if (firebaseEnabled) {
-      notice.textContent = "Firebase aktif belum memiliki autentikasi UI. Hubungkan Firebase Auth sebelum membuka produksi.";
-      return;
-    }
 
     if (username.toLowerCase() !== "admin" || password !== "kilapo") {
       notice.textContent = "Nama atau kata sandi demo tidak sesuai.";

@@ -4,8 +4,3 @@
 node_modules/
 dist/
 coverage/
-.firebase/
-firebase-debug.log
-firestore-debug.log
-*-service-account*.json
-serviceAccountKey.json
