@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3f2ee" />
+  <meta name="description" content="Lihat status booking dan progres cuci kendaraan Kilapo menggunakan kode tiket." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lacak Tiket — Kilapo.id" />
+  <meta property="og:description" content="Pantau tahapan perawatan kendaraan Kilapo menggunakan kode booking." />
+  <meta property="og:url" content="./tracking.html" />
+  <meta property="og:site_name" content="Kilapo.id" />
+  <title>Lacak Tiket — Kilapo.id</title>
+  <link rel="stylesheet" href="site.css" />
+  <script src="kilapo-config.js" defer></script>
+  <script src="firebase-integration.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="tracking">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kilapo, beranda"><span class="brand-icon">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span></span><span></span><span class="sr-only">Buka navigasi</span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="index.html" data-nav="home">Beranda</a><a href="services.html" data-nav="services">Layanan &amp; Harga</a><a href="booking.html" data-nav="booking">Booking</a><a href="tracking.html" data-nav="tracking">Lacak Tiket</a><a href="garage.html" data-nav="garage">Garasi Saya</a>
+      </nav>
+      <a class="button button-primary header-cta" href="booking.html">Booking sekarang <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="container page-shell">
+    <section class="page-hero">
+      <div><p class="eyebrow eyebrow-orange">STATUS KENDARAAN</p><h1>Tetap tahu.<br /><span>Tanpa perlu menunggu.</span></h1><p>Masukkan kode tiket booking untuk melihat ringkasan dan tahap pengerjaan kendaraanmu.</p></div>
+      <div class="page-hero-badge"><span>◎</span><b>Pelacakan tiket</b><small>Demo tersimpan di browser</small></div>
+    </section>
+
+    <section class="track-search-card">
+      <div><p class="eyebrow eyebrow-orange">CARI TIKET</p><h2>Masukkan kode booking</h2><p>Kode tiket ada di konfirmasi setelah booking berhasil.</p></div>
+      <form class="ticket-lookup" id="ticket-search"><label class="sr-only" for="ticket-number">Kode tiket</label><input id="ticket-number" type="text" placeholder="Contoh: KP-123456" autocomplete="off" required /><button class="button button-primary" type="submit">Lacak tiket <span aria-hidden="true">→</span></button></form>
+      <p class="form-notice" data-track-notice aria-live="polite"></p>
+    </section>
+
+    <section class="track-results" data-track-results aria-live="polite">
+      <div class="empty-state"><span class="empty-icon">◎</span><h2>Perjalanan kendaraanmu muncul di sini</h2><p>Belum punya tiket? Buat booking demo untuk melihat alur pelacakan dari awal sampai selesai.</p><a class="button button-primary" href="booking.html">Buat booking pertama <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="tracking-help">
+      <div><span class="help-icon">?</span><div><h3>Belum punya kode tiket?</h3><p>Setelah booking demo dibuat, kode tiket tersimpan di browser ini dan bisa dilihat lagi di halaman Garasi Saya.</p></div></div>
+      <a class="text-link" href="garage.html">Buka garasi saya <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><div><a class="brand" href="index.html"><span class="brand-icon">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a><p>Perawatan teliti. Harimu tetap jalan.</p></div><div class="footer-links"><a href="services.html">Layanan</a><a href="booking.html">Booking</a><a href="garage.html">Garasi saya</a></div></div><div class="container footer-bottom"><span>© <span data-current-year></span> Kilapo.id</span><span>Progres di halaman ini adalah simulasi</span></div></footer>
+</body>
+</html>

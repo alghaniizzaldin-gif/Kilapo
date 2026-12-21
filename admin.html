@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1c211d" />
+  <meta name="description" content="Dashboard administrasi Kilapo untuk booking, pelanggan, kendaraan, dan status layanan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Admin Kilapo" />
+  <meta property="og:description" content="Kelola operasional booking dan layanan Kilapo." />
+  <meta property="og:url" content="./admin.html" />
+  <meta property="og:site_name" content="Kilapo.id" />
+  <title>Admin — Kilapo.id</title>
+  <link rel="stylesheet" href="site.css" />
+  <script src="kilapo-config.js" defer></script>
+  <script src="site.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body data-page="admin">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kilapo, beranda"><span class="brand-icon">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a>
+      <nav class="primary-nav" aria-label="Navigasi administrasi"><a href="index.html">Situs utama</a><a href="garage.html">Garasi</a></nav>
+    </div>
+  </header>
+  <main class="container page-shell admin-shell">
+    <section class="admin-login" data-admin-login>
+      <p class="eyebrow eyebrow-orange">AKSES ADMIN DEMO</p>
+      <h1>Masuk dashboard</h1>
+      <p>Ini adalah prototipe browser. Jangan gunakan kata sandi produksi di halaman ini.</p>
+      <form id="admin-login-form" class="admin-login-form">
+        <label class="field"><span>Nama admin</span><input name="username" autocomplete="username" required /></label>
+        <label class="field"><span>Kata sandi</span><input name="password" type="password" autocomplete="current-password" required /></label>
+        <button class="button button-primary button-full" type="submit">Masuk</button>
+      </form>
+      <p class="form-notice" data-admin-login-notice aria-live="polite"></p>
+    </section>
+
+    <section class="admin-dashboard" data-admin-dashboard hidden>
+      <div class="admin-heading">
+        <div><p class="eyebrow eyebrow-orange">DASHBOARD OPERASIONAL</p><h1>Ringkasan Kilapo</h1></div>
+        <button class="button button-light" type="button" data-admin-logout>Keluar</button>
+      </div>
+      <div class="admin-stats" data-admin-stats></div>
+      <div class="admin-grid">
+        <section class="surface-card" aria-labelledby="admin-bookings-title">
+          <div class="card-heading"><div><p class="eyebrow eyebrow-orange">BOOKING</p><h2 id="admin-bookings-title">Kelola status layanan</h2></div></div>
+          <div class="admin-booking-list" data-admin-bookings></div>
+        </section>
+        <section class="surface-card" aria-labelledby="admin-customers-title">
+          <div class="card-heading"><div><p class="eyebrow eyebrow-orange">DATA</p><h2 id="admin-customers-title">Pelanggan &amp; kendaraan</h2></div></div>
+          <div class="admin-customer-list" data-admin-customers></div>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

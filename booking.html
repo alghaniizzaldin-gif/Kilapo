@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3f2ee" />
+  <meta name="description" content="Buat booking cuci Kilapo, pilih kendaraan, paket, metode kunjungan, tanggal, dan slot waktu." />
+  <title>Booking — Kilapo.id</title>
+  <link rel="stylesheet" href="site.css" />
+  <script src="kilapo-config.js" defer></script>
+  <script src="firebase-integration.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="booking">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kilapo, beranda"><span class="brand-icon">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span></span><span></span><span class="sr-only">Buka navigasi</span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="index.html" data-nav="home">Beranda</a>
+        <a href="services.html" data-nav="services">Layanan &amp; Harga</a>
+        <a href="booking.html" data-nav="booking">Booking</a>
+        <a href="tracking.html" data-nav="tracking">Lacak Tiket</a>
+        <a href="garage.html" data-nav="garage">Garasi Saya</a>
+      </nav>
+      <a class="button button-primary header-cta" href="services.html">Lihat paket <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="container page-shell">
+    <section class="page-hero page-hero-compact">
+      <div><p class="eyebrow eyebrow-orange">RESERVASI KILAPO</p><h1>Booking Drop &amp; Go</h1><p>Pilih layanan dan waktu yang cocok. Ringkasan biaya ikut berubah sesuai pilihanmu.</p></div>
+      <div class="page-hero-badge"><span>✦</span><b>Langkah 1 dari 1</b><small>Isi detail untuk buat tiket</small></div>
+    </section>
+
+    <div class="booking-layout">
+      <section class="surface-card booking-card" aria-labelledby="booking-form-title">
+        <div class="card-heading"><div><p class="eyebrow eyebrow-orange">DETAIL PESANAN</p><h2 id="booking-form-title">Kendaraanmu, pilihanmu.</h2></div><span class="secure-mark">Data demo tersimpan lokal</span></div>
+        <form id="booking-form" class="booking-form">
+          <div class="form-section">
+            <label class="form-label" for="vehicle-type">01 · Jenis kendaraan</label>
+            <select id="vehicle-type" name="vehicle" required>
+              <option value="motor">Motor / Maxi / Sport</option>
+              <option value="citycar">City car / sedan</option>
+              <option value="mpv">MPV / SUV</option>
+            </select>
+          </div>
+          <div class="form-section">
+            <label class="form-label" for="package-index">02 · Paket cuci</label>
+            <select id="package-index" name="package" required></select>
+            <p class="field-help" data-package-description></p>
+          </div>
+          <div class="form-section">
+            <span class="form-label">03 · Detail kendaraan</span>
+            <div class="input-grid">
+              <label class="field"><span>Merek / tipe</span><input id="vehicle-model" name="model" placeholder="Contoh: Honda Vario 160" required /></label>
+              <label class="field"><span>Nomor polisi</span><input id="vehicle-plate" name="plate" placeholder="B 4821 KZT" autocomplete="off" required /></label>
+            </div>
+          </div>
+          <div class="form-section">
+            <label class="form-label" for="customer-phone">04 · Nomor WhatsApp</label>
+            <input id="customer-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" pattern="[0-9+() -]{8,18}" title="Masukkan nomor telepon yang valid." required />
+            <p class="field-help">Untuk simulasi notifikasi saat kendaraan siap. Tidak dikirim ke server.</p>
+          </div>
+          <fieldset class="form-section fieldset-reset">
+            <legend class="form-label">05 · Metode kunjungan</legend>
+            <div class="visit-options">
+              <label class="visit-option selected" data-visit-card><input type="radio" name="visit" value="drop" checked /><span><b>Drop &amp; Go</b><small>Titip kunci dan lanjutkan aktivitas.</small></span><i>✦</i></label>
+              <label class="visit-option" data-visit-card><input type="radio" name="visit" value="wait" /><span><b>Tunggu di studio</b><small>Nikmati waktu di tempat sambil menunggu.</small></span><i>◷</i></label>
+            </div>
+          </fieldset>
+          <div class="form-section" id="locker-section">
+            <span class="form-label">06 · Pilih loker kunci</span>
+            <div class="locker-options" role="group" aria-label="Pilih loker">
+              <button type="button" class="locker-option" data-locker="01">01</button><button type="button" class="locker-option" data-locker="02">02</button>
+              <button type="button" class="locker-option" data-locker="03">03</button><button type="button" class="locker-option selected" data-locker="04">04</button>
+              <button type="button" class="locker-option" data-locker="05">05</button><button type="button" class="locker-option" data-locker="06">06</button>
+              <button type="button" class="locker-option" data-locker="07">07</button><button type="button" class="locker-option" data-locker="08">08</button>
+            </div>
+            <p class="field-help">Loker hanya diperlukan untuk pilihan Drop &amp; Go.</p>
+          </div>
+          <div class="form-section">
+            <span class="form-label">07 · Jadwal kunjungan</span>
+            <div class="input-grid">
+              <label class="field"><span>Tanggal</span><input id="booking-date" name="date" type="date" required /></label>
+              <label class="field"><span>Slot waktu</span><select id="booking-time" name="time" required><option value="">Pilih slot</option><option>09.00–10.00</option><option>10.00–11.00</option><option>11.00–12.00</option><option>13.00–14.00</option><option>14.00–15.00</option><option>15.00–16.00</option></select></label>
+            </div>
+          </div>
+          <div class="form-notice" data-booking-notice aria-live="polite"></div>
+          <button class="button button-primary button-large button-full" type="submit">Konfirmasi &amp; buat tiket <span aria-hidden="true">→</span></button>
+          <p class="privacy-note">Demo front-end: detail booking disimpan di penyimpanan lokal browser ini, bukan dikirim ke server.</p>
+        </form>
+      </section>
+
+      <aside class="booking-summary" aria-label="Ringkasan booking">
+        <div class="summary-label">RINGKASAN PESANAN</div>
+        <div class="summary-service-icon">✦</div>
+        <p class="summary-category" data-summary-category>Motor</p>
+        <h2 data-summary-package>Drop &amp; Go Komplit</h2>
+        <p class="summary-duration" data-summary-duration>Estimasi 35 menit</p>
+        <div class="summary-divider"></div>
+        <div class="summary-row"><span>Paket cuci</span><b data-summary-price>Rp 35.000</b></div>
+        <div class="summary-row"><span>Metode</span><b data-summary-visit>Drop &amp; Go</b></div>
+        <div class="summary-row"><span>Loker</span><b data-summary-locker>#04</b></div>
+        <div class="summary-divider"></div>
+        <div class="summary-total"><span>Total</span><b data-summary-total>Rp 35.000</b></div>
+        <div class="summary-reassurance"><span>✓</span><p>Harga ditampilkan sebelum konfirmasi. Pembayaran dilakukan saat pengambilan.</p></div>
+        <a class="summary-back-link" href="services.html">Lihat semua paket <span aria-hidden="true">↗</span></a>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><div><a class="brand" href="index.html"><span class="brand-icon">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a><p>Perawatan teliti. Harimu tetap jalan.</p></div><div class="footer-links"><a href="services.html">Layanan</a><a href="tracking.html">Lacak tiket</a><a href="garage.html">Garasi saya</a></div></div><div class="container footer-bottom"><span>© <span data-current-year></span> Kilapo.id</span><span>Prototype lokal · tanpa backend</span></div></footer>
+</body>
+</html>

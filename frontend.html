@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f4f1" />
+  <meta name="description" content="Bengkel dan perawatan kendaraan Kilapo di 22 kota. Jelajahi layanan untuk berbagai kerusakan, paket perawatan, dan siapkan ringkasan kebutuhan kendaraan." />
+  <title>Kilapo.id — Bengkel &amp; perawatan kendaraan di 22 kota</title>
+  <link rel="stylesheet" href="site.css" />
+  <script src="kilapo-config.js" defer></script>
+  <script src="firebase-integration.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kilapo, beranda"><span class="brand-icon" aria-hidden="true">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span></span><span></span><span class="sr-only">Buka navigasi</span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="index.html" data-nav="home">Beranda</a>
+        <a href="services.html" data-nav="services">Layanan &amp; Harga</a>
+        <a href="booking.html" data-nav="booking">Booking</a>
+        <a href="tracking.html" data-nav="tracking">Lacak Tiket</a>
+        <a href="garage.html" data-nav="garage">Garasi Saya</a>
+      </nav>
+      <a class="button button-primary header-cta" href="booking.html">Booking sekarang <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container home-hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> BENGKEL · PERAWATAN · 22 KOTA</p>
+        <h1>Semua urusan<br /><span>kendaraanmu.</span></h1>
+        <p class="hero-lede">Dari paket perawatan hingga perbaikan berbagai kerusakan, temukan layanan Kilapo dan area jaringannya dalam satu tempat.</p>
+        <div class="hero-actions">
+          <a class="button button-primary button-large" href="#workshop-title">Jelajahi bengkel <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="services.html">Lihat paket perawatan <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="trust-points">
+          <span><b aria-hidden="true">✓</b> Jaringan layanan di 22 kota</span>
+          <span><b aria-hidden="true">✓</b> Bengkel untuk berbagai kendala kendaraan</span>
+          <span><b aria-hidden="true">✓</b> Paket dan estimasi perawatan tersedia</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <article class="experience-card">
+          <div class="experience-top"><span class="mini-brand">KILAPO VEHICLE CARE</span><span class="preview-pill"><i aria-hidden="true"></i> 22 KOTA</span></div>
+          <div class="shine-graphic" aria-hidden="true"><span>✦</span><span>✧</span><span>✦</span></div>
+          <p class="experience-kicker">BENGKEL · PERAWATAN</p>
+          <h2>Rawat. Perbaiki.<br />Lanjutkan.</h2>
+          <div class="experience-steps">
+            <div><span class="step-check">01</span><span>Pilih kebutuhan kendaraan</span><b>✓</b></div>
+            <div><span class="step-check">02</span><span>Cek area jaringan Kilapo</span><b>✓</b></div>
+            <div><span class="step-check">03</span><span>Siapkan detail kendala</span><b>↗</b></div>
+          </div>
+        </article>
+        <div class="floating-note"><span class="note-icon">✳</span><span><b>Jaringan bengkel Kilapo</b><small>Area layanan di 22 kota</small></span></div>
+      </div>
+    </section>
+
+    <section class="container value-strip" aria-label="Keunggulan Kilapo">
+      <div><span class="value-number" aria-hidden="true">01</span><span><b>Bengkel &amp; perbaikan</b><small>Untuk beragam kendala kendaraan</small></span></div>
+      <div><span class="value-number" aria-hidden="true">02</span><span><b>Jaringan 22 kota</b><small>Area layanan Kilapo</small></span></div>
+      <div><span class="value-number" aria-hidden="true">03</span><span><b>Perawatan terencana</b><small>Paket dan estimasi sebelum booking</small></span></div>
+    </section>
+
+    <section class="container workshop-hub section-block" aria-labelledby="workshop-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-orange">BENGKEL &amp; BANTUAN JALAN</p>
+          <h2 id="workshop-title">Dari servis rutin sampai kendaraan mogok.</h2>
+          <p class="section-note">Bengkel Kilapo menangani berbagai kerusakan kendaraan. Jaringan layanan tersedia di 22 kota.</p>
+        </div>
+      </div>
+      <div class="workshop-layout">
+        <div class="workshop-overview">
+          <div class="repair-grid" aria-label="Jenis perbaikan kendaraan">
+            <article class="repair-card"><span aria-hidden="true">01</span><h3>Mesin &amp; transmisi</h3><p>Diagnosis dan penanganan gangguan performa, suara, atau kendaraan sulit dinyalakan.</p></article>
+            <article class="repair-card"><span aria-hidden="true">02</span><h3>Aki &amp; kelistrikan</h3><p>Pemeriksaan aki, sistem starter, lampu, dan kendala kelistrikan kendaraan.</p></article>
+            <article class="repair-card"><span aria-hidden="true">03</span><h3>Ban, rem &amp; kaki-kaki</h3><p>Pemeriksaan komponen yang berpengaruh pada kendali dan kenyamanan berkendara.</p></article>
+            <article class="repair-card"><span aria-hidden="true">04</span><h3>Servis &amp; kendala lain</h3><p>Sampaikan gejalanya agar bengkel dapat membantu menentukan pemeriksaan yang sesuai.</p></article>
+          </div>
+          <details class="branch-list">
+            <summary>Lihat jaringan bengkel di 22 kota</summary>
+            <ul data-branch-city-list aria-label="Kota jaringan bengkel Kilapo"></ul>
+          </details>
+        </div>
+
+        <article class="roadside-card">
+          <div class="roadside-heading">
+            <span class="roadside-icon" aria-hidden="true">!</span>
+            <div><p class="tool-kicker">KENDARAAN MOGOK?</p><h3>Siapkan ringkasan bantuan</h3></div>
+          </div>
+          <p class="roadside-intro">Pilih kota dan ceritakan kendalanya untuk membuat ringkasan yang bisa kamu sampaikan ke cabang.</p>
+          <p class="roadside-demo-note"><strong>Catatan:</strong> fitur ini masih demo. Ringkasan tidak dikirim ke teknisi dan tidak ada petugas yang dihubungi.</p>
+          <form class="roadside-form" data-roadside-form>
+            <div class="roadside-fields">
+              <div class="roadside-field">
+                <label for="roadside-city">Kota</label>
+                <select id="roadside-city" name="city" required>
+                  <option value="">Pilih kota</option>
+                  <option>Jakarta</option><option>Surabaya</option><option>Bandung</option><option>Semarang</option>
+                  <option>Surakarta</option><option>Yogyakarta</option><option>Tangerang</option><option>Tangerang Selatan</option>
+                  <option>Bekasi</option><option>Bogor</option><option>Malang</option><option>Cirebon</option>
+                  <option>Medan</option><option>Batam</option><option>Palembang</option><option>Pekanbaru</option>
+                  <option>Padang</option><option>Bandar Lampung</option><option>Balikpapan</option><option>Samarinda</option>
+                  <option>Makassar</option><option>Denpasar</option>
+                </select>
+              </div>
+              <div class="roadside-field">
+                <label for="roadside-vehicle">Kendaraan</label>
+                <select id="roadside-vehicle" name="vehicle" required>
+                  <option value="">Pilih jenis</option>
+                  <option>Motor</option><option>Mobil</option><option>Kendaraan lainnya</option>
+                </select>
+              </div>
+              <div class="roadside-field roadside-field-wide">
+                <label for="roadside-issue">Kendala utama</label>
+                <select id="roadside-issue" name="issue" required>
+                  <option value="">Pilih kendala</option>
+                  <option>Mesin mati atau sulit dinyalakan</option>
+                  <option>Aki atau kelistrikan</option>
+                  <option>Ban bermasalah</option>
+                  <option>Rem atau kaki-kaki</option>
+                  <option>Transmisi</option>
+                  <option>Kendala lainnya</option>
+                </select>
+              </div>
+              <div class="roadside-field roadside-field-wide">
+                <label for="roadside-details">Ceritakan gejalanya</label>
+                <textarea id="roadside-details" name="details" rows="3" maxlength="300" placeholder="Contoh: mesin mati dan tidak bisa dinyalakan kembali." required></textarea>
+              </div>
+            </div>
+            <button class="button button-primary" type="submit">Buat ringkasan <span aria-hidden="true">→</span></button>
+          </form>
+          <div class="roadside-result" data-roadside-result role="status" aria-live="polite" hidden>
+            <strong>Ringkasan draft — belum terkirim</strong>
+            <textarea data-roadside-summary rows="6" readonly aria-label="Ringkasan bantuan mogok"></textarea>
+            <p>Salin ringkasan ini bila ingin menyampaikan detail kepada cabang Kilapo secara langsung.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container campaign-section" aria-labelledby="campaign-title">
+      <div class="section-heading campaign-heading">
+        <div><p class="eyebrow eyebrow-orange">KILAPO · CERITA LAYANAN</p><h2 id="campaign-title">Perawatan yang mengikuti ritmemu.</h2><p class="section-note">Delapan cara praktis untuk menjaga kendaraan tetap terawat.</p></div>
+        <div class="campaign-arrows" aria-label="Kontrol iklan">
+          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Iklan sebelumnya">←</button>
+          <button class="carousel-arrow carousel-arrow-next" type="button" data-carousel-next aria-label="Iklan berikutnya">→</button>
+        </div>
+      </div>
+      <div class="campaign-carousel" data-campaign-carousel role="region" aria-roledescription="carousel" aria-label="Cerita layanan Kilapo">
+        <div class="campaign-track" data-campaign-track>
+          <article class="campaign-slide" data-ad-slide data-tone="dark" data-ad-title="Cuci yang mengikuti ritmemu" aria-roledescription="slide" aria-label="1 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">01 · DROP &amp; GO</p><h3>Titip kotor.<br /><span>Ambil kinclong.</span></h3><p>Lanjutkan aktivitasmu, lalu pantau tiket untuk melihat tahapan pengerjaan.</p><a class="button button-primary" href="booking.html">Coba Drop &amp; Go <span aria-hidden="true">→</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">KILAPO · YOUR TIME</span><b class="poster-icon">🛵</b><strong>CUCI.<br />TITIP.<br />JALAN.</strong><span class="poster-bottom">Simpel dari awal.</span></div><span class="poster-sticker">01 / 08</span></div>
+          </article>
+          <article class="campaign-slide" data-ad-slide data-tone="mint" data-ad-title="Cuci tangan lebih teliti" aria-roledescription="slide" aria-label="2 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">02 · HAND WASH CARE</p><h3>Lebih teliti.<br /><span>Lebih terasa.</span></h3><p>Cuci tangan dan lap microfiber memberi perhatian pada detail kendaraan.</p><a class="button button-dark" href="services.html">Lihat layanan <span aria-hidden="true">↗</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">DETAIL YANG DIPERHATIKAN</span><b class="poster-icon">🫧</b><strong>HALUS<br />DI SETIAP<br />SISI.</strong><span class="poster-bottom">Cuci tangan · Kilapo</span></div><span class="poster-sticker">CARE FIRST</span></div>
+          </article>
+          <article class="campaign-slide" data-ad-slide data-tone="peach" data-ad-title="Perawatan motor harian" aria-roledescription="slide" aria-label="3 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">03 · MOTOR CARE</p><h3>Teman jalanmu<br /><span>layak dirawat.</span></h3><p>Pilih paket motor untuk kebutuhan harian, dari cuci cepat hingga detail &amp; wax.</p><a class="button button-primary" href="services.html">Pilih paket motor <span aria-hidden="true">→</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">MOTOR · MAXI · SPORT</span><b class="poster-icon">🏍️</b><strong>RIDE<br />BRIGHT.</strong><span class="poster-bottom">Paket mulai Rp 20.000*</span></div><span class="poster-sticker">BUAT YANG SERING JALAN</span></div>
+          </article>
+          <article class="campaign-slide" data-ad-slide data-tone="lavender" data-ad-title="Kilap untuk perjalanan keluarga" aria-roledescription="slide" aria-label="4 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">04 · CAR CARE</p><h3>Perjalanan nyaman<br /><span>dimulai dari bersih.</span></h3><p>Rawat bodi dan kabin untuk kenyamanan perjalananmu berikutnya.</p><a class="button button-dark" href="services.html">Jelajahi paket mobil <span aria-hidden="true">↗</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">CITY CAR · MPV · SUV</span><b class="poster-icon">🚙</b><strong>READY<br />FOR THE<br />NEXT RIDE.</strong><span class="poster-bottom">Bersih luar, nyaman dalam.</span></div><span class="poster-sticker">NEXT STOP: ANYWHERE</span></div>
+          </article>
+          <article class="campaign-slide" data-ad-slide data-tone="sand" data-ad-title="Titip kunci dengan praktis" aria-roledescription="slide" aria-label="5 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">05 · DROP &amp; GO</p><h3>Titip kunci.<br /><span>Lanjutkan harimu.</span></h3><p>Pilih metode Drop &amp; Go untuk alur kunjungan yang lebih fleksibel.</p><a class="button button-primary" href="booking.html">Pilih Drop &amp; Go <span aria-hidden="true">→</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">DROP &amp; GO MADE SIMPLE</span><b class="poster-icon">🔐</b><strong>DROP<br />THE KEY.<br />KEEP GOING.</strong><span class="poster-bottom">Pilihan kunjungan · Kilapo</span></div><span class="poster-sticker">YOUR DAY, YOUR WAY</span></div>
+          </article>
+          <article class="campaign-slide" data-ad-slide data-tone="blue" data-ad-title="Paket dan harga yang jelas" aria-roledescription="slide" aria-label="6 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">06 · CLEAR PRICING</p><h3>Paket jelas.<br /><span>Pilih dengan tenang.</span></h3><p>Bandingkan layanan dan estimasi biaya sebelum mengonfirmasi booking.</p><a class="button button-dark" href="services.html">Bandingkan paket <span aria-hidden="true">↗</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">NO GUESSWORK</span><b class="poster-icon">＄</b><strong>TAHU<br />HARGANYA<br />DARI AWAL.</strong><span class="poster-bottom">Pilih yang paling pas buatmu.</span></div><span class="poster-sticker">SIMPLE &amp; CLEAR</span></div>
+          </article>
+          <article class="campaign-slide" data-ad-slide data-tone="green" data-ad-title="Pantau progres cuci" aria-roledescription="slide" aria-label="7 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">07 · TICKET TRACKING</p><h3>Lihat progres.<br /><span>Tanpa menebak.</span></h3><p>Gunakan kode tiket untuk melihat tahapan pengerjaan hingga kendaraan siap diambil.</p><a class="button button-dark" href="tracking.html">Lihat pelacakan <span aria-hidden="true">↗</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">STATUS YANG MUDAH DICEK</span><b class="poster-icon">◷</b><strong>SEE THE<br />PROGRESS.</strong><span class="poster-bottom">Satu tiket · Tahap jelas.</span></div><span class="poster-sticker">KP-8492 · PREVIEW</span></div>
+          </article>
+          <article class="campaign-slide" data-ad-slide data-tone="rose" data-ad-title="Kendaraanmu tersimpan di garasi" aria-roledescription="slide" aria-label="8 dari 8">
+            <div class="campaign-copy"><p class="campaign-kicker">08 · YOUR GARAGE</p><h3>Kenali kendaraanmu.<br /><span>Booking lebih ringkas.</span></h3><p>Simpan detail kendaraan di perangkat ini untuk memudahkan pengisian booking berikutnya.</p><a class="button button-primary" href="garage.html">Buka Garasi Saya <span aria-hidden="true">→</span></a></div>
+            <div class="campaign-art" aria-hidden="true"><div class="poster-orbit"></div><div class="poster-card"><span class="poster-top">A LITTLE SPACE FOR YOUR RIDE</span><b class="poster-icon">⌂</b><strong>YOUR<br />RIDE.<br />YOUR SPACE.</strong><span class="poster-bottom">Tersimpan di perangkatmu.</span></div><span class="poster-sticker">GARASI KILAPO</span></div>
+          </article>
+        </div>
+      </div>
+      <div class="campaign-footer">
+        <div class="carousel-dots" data-carousel-dots role="group" aria-label="Pilih iklan"></div>
+        <p data-carousel-status aria-live="polite">1 / 8 · Cuci yang mengikuti ritmemu</p>
+        <button class="carousel-toggle" type="button" data-carousel-toggle aria-pressed="false">Jeda tayangan</button>
+      </div>
+      <p class="campaign-disclaimer">Materi layanan dan harga merupakan informasi demo Kilapo. Harga final dapat mengikuti ketentuan studio.</p>
+    </section>
+
+    <section class="container section-block" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <div><p class="eyebrow eyebrow-orange">LAYANAN PILIHAN</p><h2 id="featured-title">Paket perawatan sesuai kendaraanmu.</h2></div>
+        <a class="text-link" href="services.html">Jelajahi semua paket <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="service-grid" data-featured-services></div>
+    </section>
+
+    <section class="container vehicle-hub section-block" aria-labelledby="vehicle-hub-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-orange">TOOLS KENDARAAN</p>
+          <h2 id="vehicle-hub-title">Perjalanan dan perawatan, lebih terencana.</h2>
+          <p class="section-note">Alat praktis untuk membantu mengatur biaya perjalanan dan jadwal servis.</p>
+        </div>
+      </div>
+      <div class="vehicle-tools-grid">
+        <article class="vehicle-tool-card">
+          <div class="vehicle-tool-heading">
+            <span class="tool-icon" aria-hidden="true">↗</span>
+            <div><p class="tool-kicker">ESTIMASI PERJALANAN</p><h3>Hitung perkiraan BBM</h3></div>
+          </div>
+          <p class="tool-description">Masukkan total jarak, efisiensi kendaraan, dan harga BBM per liter.</p>
+          <form class="tool-form" data-fuel-calculator>
+            <div class="tool-fields">
+              <div class="tool-field">
+                <label for="fuel-distance">Total jarak (km)</label>
+                <input id="fuel-distance" name="distance" type="number" min="0.1" step="any" inputmode="decimal" placeholder="Contoh: 120" required />
+              </div>
+              <div class="tool-field">
+                <label for="fuel-efficiency">Efisiensi (km/liter)</label>
+                <input id="fuel-efficiency" name="efficiency" type="number" min="0.1" max="100" step="any" inputmode="decimal" placeholder="Contoh: 12" required />
+              </div>
+              <div class="tool-field tool-field-wide">
+                <label for="fuel-price">Harga BBM per liter (Rp)</label>
+                <input id="fuel-price" name="price" type="number" min="1" step="1" inputmode="numeric" placeholder="Contoh: 10000" required />
+              </div>
+            </div>
+            <button class="button button-dark" type="submit">Hitung estimasi <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="tool-result" data-fuel-result role="status" aria-live="polite" hidden></p>
+          <p class="tool-note">Perkiraan sederhana; kondisi jalan dan pemakaian aktual dapat mengubah hasil.</p>
+        </article>
+
+        <article class="vehicle-tool-card">
+          <div class="vehicle-tool-heading">
+            <span class="tool-icon" aria-hidden="true">◷</span>
+            <div><p class="tool-kicker">CATATAN DI PERANGKAT INI</p><h3>Pengingat perawatan</h3></div>
+          </div>
+          <p class="tool-description">Catat servis berikutnya agar mudah dicek kembali saat membuka Kilapo di browser ini.</p>
+          <form class="tool-form" data-maintenance-form>
+            <div class="tool-fields">
+              <div class="tool-field">
+                <label for="reminder-vehicle">Kendaraan</label>
+                <input id="reminder-vehicle" name="vehicle" type="text" maxlength="60" placeholder="Contoh: Mobil keluarga" required />
+              </div>
+              <div class="tool-field">
+                <label for="reminder-date">Tanggal pengingat</label>
+                <input id="reminder-date" name="date" type="date" required />
+              </div>
+              <div class="tool-field tool-field-wide">
+                <label for="reminder-task">Perawatan yang perlu diingat</label>
+                <input id="reminder-task" name="task" type="text" maxlength="80" placeholder="Contoh: Ganti oli" required />
+              </div>
+            </div>
+            <button class="button button-dark" type="submit">Simpan pengingat <span aria-hidden="true">→</span></button>
+          </form>
+          <p class="tool-feedback" data-maintenance-feedback role="status" aria-live="polite"></p>
+          <ul class="reminder-list" data-maintenance-list aria-live="polite"></ul>
+          <p class="tool-note">Data tersimpan hanya di browser ini. Pengingat tidak mengirim notifikasi saat situs ditutup.</p>
+        </article>
+      </div>
+
+      <details class="vehicle-checklist">
+        <summary>Checklist singkat sebelum perjalanan</summary>
+        <div class="vehicle-checklist-grid">
+          <label><input type="checkbox" /> Periksa kondisi ban dan tekanan sesuai rekomendasi kendaraan.</label>
+          <label><input type="checkbox" /> Pastikan lampu dan lampu sein berfungsi.</label>
+          <label><input type="checkbox" /> Perhatikan indikator, cairan, atau kebocoran yang tidak biasa.</label>
+          <label><input type="checkbox" /> Siapkan dokumen kendaraan dan perlengkapan darurat.</label>
+        </div>
+        <p>Checklist ini membantu pemeriksaan awal dan bukan pengganti pemeriksaan teknisi.</p>
+      </details>
+    </section>
+
+    <section class="process-band">
+      <div class="container process-layout">
+        <div class="process-intro">
+          <p class="eyebrow eyebrow-orange">DROP &amp; GO</p>
+          <h2>Empat langkah.<br />Tidak ada waktu terbuang.</h2>
+          <p>Alur yang jelas dari memilih paket hingga kendaraan siap diambil.</p>
+          <a class="button button-dark" href="booking.html">Pilih waktu booking <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="process-list">
+          <article><span aria-hidden="true">01</span><div><h3>Pilih paket &amp; jadwal</h3><p>Tentukan jenis kendaraan, layanan, dan waktu kunjungan.</p></div><b aria-hidden="true">↗</b></article>
+          <article><span aria-hidden="true">02</span><div><h3>Serahkan kendaraan</h3><p>Pilih Drop &amp; Go atau tunggu di studio.</p></div><b aria-hidden="true">↗</b></article>
+          <article><span aria-hidden="true">03</span><div><h3>Pantau pengerjaan</h3><p>Lihat perkembangan melalui halaman pelacakan tiket.</p></div><b aria-hidden="true">↗</b></article>
+          <article><span aria-hidden="true">04</span><div><h3>Ambil saat siap</h3><p>Selesaikan pembayaran saat kendaraan diambil.</p></div><b aria-hidden="true">✓</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container closing-cta">
+      <div><p class="eyebrow">LANGKAH BERIKUTNYA</p><h2>Mulai dari kebutuhan kendaraanmu.</h2><p>Jelajahi layanan bengkel, cek area jaringan, atau pilih paket perawatan yang sesuai.</p></div>
+      <a class="button button-primary button-large" href="#workshop-title">Jelajahi layanan <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div><a class="brand" href="index.html" aria-label="Kilapo, beranda"><span class="brand-icon" aria-hidden="true">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a><p>Perawatan kendaraan, dirancang untuk waktumu.</p></div>
+      <div class="footer-links"><a href="services.html">Layanan</a><a href="booking.html">Booking</a><a href="tracking.html">Lacak tiket</a><a href="garage.html">Garasi saya</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span data-current-year></span> Kilapo.id</span><span>Demo interaktif · data booking tersimpan di browser ini</span></div>
+  </footer>
+</body>
+</html>

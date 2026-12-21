@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3f2ee" />
+  <meta name="description" content="Simpan daftar kendaraan dan lihat riwayat booking Kilapo dari browser yang kamu gunakan." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Garasi Saya — Kilapo.id" />
+  <meta property="og:description" content="Kelola kendaraan dan riwayat booking Kilapo dari satu halaman." />
+  <meta property="og:url" content="./garage.html" />
+  <meta property="og:site_name" content="Kilapo.id" />
+  <title>Garasi Saya — Kilapo.id</title>
+  <link rel="stylesheet" href="site.css" />
+  <script src="kilapo-config.js" defer></script>
+  <script src="firebase-integration.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body data-page="garage">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Kilapo, beranda"><span class="brand-icon">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-menu-toggle><span></span><span></span><span class="sr-only">Buka navigasi</span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="index.html" data-nav="home">Beranda</a><a href="services.html" data-nav="services">Layanan &amp; Harga</a><a href="booking.html" data-nav="booking">Booking</a><a href="tracking.html" data-nav="tracking">Lacak Tiket</a><a href="garage.html" data-nav="garage">Garasi Saya</a>
+      </nav>
+      <a class="button button-primary header-cta" href="booking.html">Booking kendaraan <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="container page-shell">
+    <section class="page-hero">
+      <div><p class="eyebrow eyebrow-orange">RUANG KENDARAANMU</p><h1>Semua kendaraan.<br /><span>Satu garasi kecil.</span></h1><p>Simpan detail kendaraan di browser ini agar mudah ditemukan saat kamu membuat booking berikutnya.</p></div>
+      <div class="page-hero-badge"><span>⌂</span><b>Garasi lokal</b><small>Privat di perangkat ini</small></div>
+    </section>
+
+    <section class="garage-toolbar">
+      <div><p class="eyebrow eyebrow-orange">KENDARAAN TERSIMPAN</p><h2>Garasi saya <span class="count-pill" data-garage-count>0</span></h2><p>Detail kendaraan hanya disimpan secara lokal di browser ini.</p></div>
+      <a class="button button-primary" href="#add-vehicle">+ Tambah kendaraan</a>
+    </section>
+    <section class="garage-grid" data-garage-list aria-live="polite"></section>
+
+    <section class="section-block history-section">
+      <div class="section-heading"><div><p class="eyebrow eyebrow-orange">AKTIVITAS</p><h2>Riwayat booking</h2></div><a class="text-link" href="tracking.html">Lacak tiket <span aria-hidden="true">↗</span></a></div>
+      <div class="history-list" data-booking-history aria-live="polite"></div>
+    </section>
+
+    <section class="add-vehicle-card" id="add-vehicle">
+      <div><p class="eyebrow eyebrow-orange">GARASI PRIBADIMU</p><h2>Tambah kendaraan</h2><p>Simpan kendaraan yang sering kamu rawat supaya booking selanjutnya lebih cepat.</p></div>
+      <form class="add-vehicle-form" id="garage-form">
+        <label class="field"><span>Merek / tipe kendaraan</span><input name="model" placeholder="Contoh: Honda Vario 160" required /></label>
+        <label class="field"><span>Nomor polisi</span><input name="plate" placeholder="B 1234 ABC" required /></label>
+        <label class="field"><span>Kategori</span><select name="vehicle" required><option value="motor">Motor</option><option value="citycar">City car / sedan</option><option value="mpv">MPV / SUV</option></select></label>
+        <button class="button button-dark" type="submit">Simpan ke garasi <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="privacy-note">Tidak ada akun atau server di demo ini. Menghapus data browser juga akan menghapus daftar garasi.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><div><a class="brand" href="index.html"><span class="brand-icon">K</span><span>Kilapo<span class="brand-dot">.id</span></span></a><p>Perawatan teliti. Harimu tetap jalan.</p></div><div class="footer-links"><a href="services.html">Layanan</a><a href="booking.html">Booking</a><a href="tracking.html">Lacak tiket</a></div></div><div class="container footer-bottom"><span>© <span data-current-year></span> Kilapo.id</span><span>Data tersimpan di browser ini saja</span></div></footer>
+</body>
+</html>
